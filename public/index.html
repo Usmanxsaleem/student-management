@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Management</h1>
+        <p>Add, view,update and delete students.</p>
+    </div>
+    <form id="studentForm">
+        <input type="hidden" id="studentId">
+
+        <input type="text"
+        id="name"
+        placeholder="student name"
+        required>
+
+        <input type="email"
+        id="email"
+        placeholder="Student email"
+        required>
+
+        <input type="number"
+        id="age"
+        placeholder="Student age"
+        min="1"
+        required>
+
+        <button type="submit" id="submitBtn">Add student</button>
+        <button type="button" id="cancelBtn" hidden>cancel edit</button>
+    </form>
+    <p id="message"></p>
+    <h2>Student List</h2>
+    <div id="studentList">
+        loading students...
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
